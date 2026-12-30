@@ -12,8 +12,5 @@ On 300 SciFact queries, giving titles more weight improved mean reciprocal rank,
 
 [Explore the results](https://github.com/HamzaAkel/retrieval-lab#findings) · [Inspect the rankings](https://github.com/HamzaAkel/retrieval-lab/blob/main/results/queries.csv)
 
-### Earlier collaboration
-
-[React frontend for a team Flask project](https://github.com/haemos0/PROJETWEB32024/pull/2) · I contributed the initial frontend, including signup, login and protected routes, in 2024.
 
 [Connect on LinkedIn](https://www.linkedin.com/in/akelhamza/)
